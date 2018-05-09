@@ -187,3 +187,8 @@ MyISAM会将表存储在两个文件中：数据文件和索引文件，分别�
 第一种：ALTERTABLE mytable ENGINE= InnoDB; 需要执行很长的时间，
 第二种：导入与导出。使用mysqldump工具将数据导出到文件，再修改文件中CREATE TABLE语句的存储引擎选项。
 第三种：先创建一个新的存储引擎的表，然后利用INSERT ...SELECT来导数据。
+
+
+
+索引的实现：
+？？？？？？？？
