@@ -1,1 +1,3 @@
-Welcome to the caizhicun103.github.io wiki!
+最近目标：领域驱动设计、数据库、redis、spring源码、spring boot、jdk源码、jvm、性能调优
+远期目标：zookeeper、dubbo、thrift、搜索引擎、算法、推荐
+方法论总结：
