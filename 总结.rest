@@ -19,6 +19,7 @@ https://www.cnblogs.com/kubixuesheng/p/4397798.html
 16、JVM 
 http://www.cnblogs.com/littleLord/p/5380624.html#currentPreClean
 http://www.importnew.com/1993.html
+https://tech.meituan.com/2017/12/29/jvm-optimize.html
 17、Spring 源码分析
 18、设计模式总结
 19、动态规划，及基本算法
