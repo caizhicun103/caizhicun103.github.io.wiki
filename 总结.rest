@@ -30,6 +30,7 @@ https://www.jianshu.com/p/16b1baf015e8
 22、架构设计---秒杀、全局id
 23、分布式事务
 https://www.jianshu.com/p/16b1baf015e8
+https://blog.csdn.net/d729332647/article/details/79324767
 24、事务的实现原理 
 https://mp.weixin.qq.com/s?__biz=MzAwMDEzNTc1Mw==&mid=2247484211&idx=2&sn=de1de4469fc416e2bb9f385375f855f8&chksm=9aecc415ad9b4d030c00abde50ba94ac10fbb5cd8ba7d432ce606ace9e767e0ca825676a45cd&scene=0&xtrack=1&key=6428ac3461cc3e2e5aeff38526e8cc309964251d2b0cfbb909dd2d4c53f69d26943a85bc04346ecbc85ef07a5bc057440398a3c92abdfe94effb98694d927a814f429750386f4128b83d83b554f48eea&ascene=0&uin=MjcwNTMyNjg2Mw%3D%3D&devicetype=iMac+MacBookPro11%2C4+OSX+OSX+10.14.3+build(18D109)&version=12020610&nettype=WIFI&lang=zh_CN&fontScale=100&pass_ticket=r16J9pG5GlX2aAlGu%2B%2BINHoezXGhbmwDtvXxlpAD%2FwiL7t8QRE4RhbnvIwSWaAa6
 25、代码题库
