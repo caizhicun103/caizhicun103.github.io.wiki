@@ -25,6 +25,7 @@ https://tech.meituan.com/2017/12/29/jvm-optimize.html
 19、动态规划，及基本算法
 https://www.cnblogs.com/wuyuegb2312/p/3281264.html
 20、分布式一致性
+https://www.jianshu.com/p/16b1baf015e8
 21、消息队列
 22、架构设计---秒杀、全局id
 23、分布式事务
