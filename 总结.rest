@@ -45,5 +45,5 @@ https://www.cnblogs.com/wuyuegb2312/p/3281264.html
 https://www.jianshu.com/p/2b29607b7778
 30、mybatis
 http://www.mybatis.org/mybatis-3/zh/getting-started.html
-31 、threadlocal
+31 、threadlocal、InheritableThreadLocal、thread.join()
 https://www.jianshu.com/p/8f4f58b4b8ab
