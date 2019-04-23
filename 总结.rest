@@ -49,3 +49,4 @@ http://www.mybatis.org/mybatis-3/zh/getting-started.html
 https://www.jianshu.com/p/8f4f58b4b8ab
 32、一致性hash
 33、偏向锁、轻量级锁、重量级锁
+34、用户态 用户空间、内核态 内核空间
