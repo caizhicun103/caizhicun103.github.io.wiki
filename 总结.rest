@@ -48,3 +48,4 @@ http://www.mybatis.org/mybatis-3/zh/getting-started.html
 31 、threadlocal、InheritableThreadLocal、thread.join()、LinkedHashMap、newCachedThreadPool
 https://www.jianshu.com/p/8f4f58b4b8ab
 32、一致性hash
+33、偏向锁、轻量级锁、重量级锁
