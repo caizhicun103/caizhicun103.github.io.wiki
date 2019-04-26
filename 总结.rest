@@ -11,6 +11,7 @@ https://www.cnblogs.com/kubixuesheng/p/4397798.html
 8、solr 查找算法
 9、es 查找算法
 10、redis 
+https://blog.csdn.net/azurelaker/article/details/85045245
 11、跳表使用场景
 12、zookeeper选举算法
 13、通信机制(RPC)
@@ -50,3 +51,4 @@ https://www.jianshu.com/p/8f4f58b4b8ab
 32、一致性hash
 33、偏向锁、轻量级锁、重量级锁
 34、用户态 用户空间、内核态 内核空间
+35、
