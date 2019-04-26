@@ -16,6 +16,7 @@ https://blog.csdn.net/azurelaker/article/details/85045245
 12、zookeeper选举算法
 13、通信机制(RPC)
 14、数据库（同步机制对比）
+https://www.cnblogs.com/paul8339/p/9667701.html
 15、过期机制对比
 16、JVM 
 http://www.cnblogs.com/littleLord/p/5380624.html#currentPreClean
