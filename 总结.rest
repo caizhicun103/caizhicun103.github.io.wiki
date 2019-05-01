@@ -1,4 +1,5 @@
-###1、哈夫曼树也叫最优二叉树,适合权值不同，获取最小加权路径值，典型应用为编解码
+
+https://mp.weixin.qq.com/s/vl4-_ULDJrGExOgzkT_r_A###1、哈夫曼树也叫最优二叉树,适合权值不同，获取最小加权路径值，典型应用为编解码
 字符出现频率最高的路径最短，编码最短，从而使整个编码长度变小。
 编解码双方需要知道：编解码双方都需要知道编解码规则
 https://www.cnblogs.com/kubixuesheng/p/4397798.html
@@ -30,6 +31,7 @@ https://blog.csdn.net/xiaomingdetianxia/article/details/77688945
 https://www.cnblogs.com/wuyuegb2312/p/3281264.html
 20、分布式一致性
 https://www.jianshu.com/p/16b1baf015e8
+https://mp.weixin.qq.com/s/vl4-_ULDJrGExOgzkT_r_A
 21、消息队列
 22、架构设计---秒杀、全局id
 23、分布式事务
