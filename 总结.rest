@@ -56,7 +56,8 @@ http://www.mybatis.org/mybatis-3/zh/getting-started.html
 31 、threadlocal、InheritableThreadLocal、thread.join()、LinkedHashMap、newCachedThreadPool
 https://www.jianshu.com/p/8f4f58b4b8ab
 32、一致性hash
-33、偏向锁、轻量级锁、重量级锁
+33、偏向锁、轻量级锁、重量级锁 aqs
+https://www.jianshu.com/p/7c7a5df5bda6?ref=myread
 34、用户态 用户空间、内核态 内核空间
 35、系统的架构演进、系统相关相关性、系统的难点、分布式事务的实现原理
 36、项目总结
